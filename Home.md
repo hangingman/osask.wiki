@@ -9,9 +9,15 @@ Welcome to the osask wiki!
 * Osaskのライセンスに関して  
 [Osaskのライセンス周りの話](https://github.com/Hiroyuki-Nagata/osask/wiki/Osask%E3%81%AE%E3%83%A9%E3%82%A4%E3%82%BB%E3%83%B3%E3%82%B9%E5%91%A8%E3%82%8A%E3%81%AE%E8%A9%B1)
   
-* 参考  
+* ほかの独自OS参考  
 [BayOS](http://haribote.org/index.php?bayside)  
 はりぼてOS を参考に C++ で完全に書き直した OS です。  
 aska, nask, naskcnvが動作したあとは、BayOSのような  
 C++で書かれたOSに改造したいところである。  
   
+[TorilOS ](http://www5a.biglobe.ne.jp/~torilon/torilos/#spec)  
+はりぼてOSを参考に作られたCUIベースのOS  
+- アプリのバイナリ形式がelf(スタティックリンクバイナリのみ）
+- 開発は川合さんツール(naskや川合さんカスタムgcc）でなくLinux付属のgasとgcc
+
+
