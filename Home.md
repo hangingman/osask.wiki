@@ -1,4 +1,4 @@
-Welcome to the osask wiki!
+### 概要
 
 * Travisによるビルド状況  
 [![Build Status](https://travis-ci.org/Hiroyuki-Nagata/osask.svg?branch=master)](https://travis-ci.org/Hiroyuki-Nagata/osask)  
@@ -9,7 +9,8 @@ Welcome to the osask wiki!
 * Osaskのライセンスに関して  
 [Osaskのライセンス周りの話](https://github.com/Hiroyuki-Nagata/osask/wiki/Osask%E3%81%AE%E3%83%A9%E3%82%A4%E3%82%BB%E3%83%B3%E3%82%B9%E5%91%A8%E3%82%8A%E3%81%AE%E8%A9%B1)
   
-* ほかの独自OS参考  
+### ほかの独自OS参考  
+
 [BayOS](http://haribote.org/index.php?bayside)  
 はりぼてOS を参考に C++ で完全に書き直した OS です。  
 aska, nask, naskcnvが動作したあとは、BayOSのような  
