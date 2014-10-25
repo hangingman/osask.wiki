@@ -7,6 +7,7 @@
   
 - 資料  
 [28GO​/ライブラリ](http://osask.net/w/549.html)  
+[hideyosi​/g01アプリ一覧](http://osask.net/w/508.html)  
   
 一応startup.askにより循環参照はされていないという認識、だが…  
   
