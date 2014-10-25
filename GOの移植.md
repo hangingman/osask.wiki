@@ -7,6 +7,7 @@
 とりあえず[ここ](http://www2.hideyosi.com/~hideyosi/age/goset/goset-006.tgz)からLinux/UNIX系統で動くものが取得できるはず...  
 差分を見てマージできるか？  
   
+### GO Toolsとでも呼ぼうか  
 ```
 go_0020相当
  gocc1 (cc1)
@@ -24,7 +25,7 @@ osalink1
 bim2bin3
 txt2bin
 ```
-
+  
 ### 20GO
   
 20GOを以下に格納した(...この頃のほうがソースコードの構成管理がきちんとされている印象がある）    
