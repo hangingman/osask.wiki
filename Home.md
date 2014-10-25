@@ -12,6 +12,7 @@
 * Osaskのセルフホスティングとブートストラップについて  
 [Osaskのブートストラップ問題](https://github.com/Hiroyuki-Nagata/osask/wiki/Osask%E3%81%AE%E3%83%96%E3%83%BC%E3%83%88%E3%82%B9%E3%83%88%E3%83%A9%E3%83%83%E3%83%97%E5%95%8F%E9%A1%8C)  
   
+* Osask開発環境の移植関連  
 [GOの移植](https://github.com/Hiroyuki-Nagata/osask/wiki/GO%E3%81%AE%E7%A7%BB%E6%A4%8D)  
   
 ### ほかの独自OS参考  
