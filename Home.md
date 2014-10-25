@@ -14,6 +14,7 @@
   
 * Osask開発環境の移植関連  
 [GOの移植](https://github.com/Hiroyuki-Nagata/osask/wiki/GO%E3%81%AE%E7%A7%BB%E6%A4%8D)  
+[GO Toolsのビルド](https://github.com/Hiroyuki-Nagata/osask/wiki/GO-Tools%E3%81%AE%E3%83%93%E3%83%AB%E3%83%89)
   
 ### ほかの独自OS参考  
 
