@@ -26,7 +26,9 @@ C++で書かれたOSに改造したいところである。
 [TorilOS ](http://www5a.biglobe.ne.jp/~torilon/torilos/#spec)  
 はりぼてOSを参考に作られたCUIベースのOS  
 - アプリのバイナリ形式がelf(スタティックリンクバイナリのみ）
-- 開発は川合さんツール(naskや川合さんカスタムgcc）でなくLinux付属のgasとgcc
+- 開発は川合さんツール(naskや川合さんカスタムgcc）でなくLinux付属のgasとgcc  
+[minix](https://github.com/minix3/minix)
+タンネンバウム教授のOS、こちらは規模もそこまで大きくなく参考にしやすそう
   
 [AmigaOS](http://ja.wikipedia.org/wiki/AmigaOS)  
 昔のOS、マルチタスク性に優れていたらしい、これはオープンソース実装はない  
