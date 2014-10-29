@@ -27,5 +27,9 @@ C++で書かれたOSに改造したいところである。
 はりぼてOSを参考に作られたCUIベースのOS  
 - アプリのバイナリ形式がelf(スタティックリンクバイナリのみ）
 - 開発は川合さんツール(naskや川合さんカスタムgcc）でなくLinux付属のgasとgcc
-
-
+  
+[AmigaOS](http://ja.wikipedia.org/wiki/AmigaOS)  
+昔のOS、マルチタスク性に優れていたらしい、これはオープンソース実装はない  
+  
+[AROS Research Operating System](http://ja.wikipedia.org/wiki/AROS_Research_Operating_System)  
+AmigaOSのクローン実装、面白そう  
