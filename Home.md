@@ -1,7 +1,10 @@
 ### 概要
 
-* Travisによるビルド状況  
+* Travisによるビルド状況( for Linux / OS X )  
 [![Build Status](https://travis-ci.org/Hiroyuki-Nagata/osask.svg?branch=master)](https://travis-ci.org/Hiroyuki-Nagata/osask)  
+  
+* AppVeyorによるビルド状況 ( for Windows )  
+[![Build Status](https://ci.appveyor.com/api/projects/status/github/Hiroyuki-Nagata/osask?branch=master&svg=true)](https://ci.appveyor.com/project/Hiroyuki-Nagata/osask)
   
 * Travis  
 [https://travis-ci.org/Hiroyuki-Nagata/osask](https://travis-ci.org/Hiroyuki-Nagata/osask)
