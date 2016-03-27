@@ -6,8 +6,8 @@
 * AppVeyorによるビルド状況 ( for Windows )  
 [![Build Status](https://ci.appveyor.com/api/projects/status/github/Hiroyuki-Nagata/osask?branch=master&svg=true)](https://ci.appveyor.com/project/Hiroyuki-Nagata/osask)
   
-* Travis  
-[https://travis-ci.org/Hiroyuki-Nagata/osask](https://travis-ci.org/Hiroyuki-Nagata/osask)
+* OS自作入門メモ  
+[http://buildos.xxxxxxxx.jp/](http://buildos.xxxxxxxx.jp/)
 
 * Osaskのライセンスに関して  
 [Osaskのライセンス周りの話](https://github.com/Hiroyuki-Nagata/osask/wiki/Osask%E3%81%AE%E3%83%A9%E3%82%A4%E3%82%BB%E3%83%B3%E3%82%B9%E5%91%A8%E3%82%8A%E3%81%AE%E8%A9%B1)
