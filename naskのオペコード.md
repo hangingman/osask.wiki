@@ -2,8 +2,8 @@
 
 | OPCODE    | 役割                              | 
 | ----------|-----------------------------------| 
-| OPE_DB    | 					| 
-| OPE_RESB  | 					| 
+| OPE_DB    | DBは「data byte」の略で、ファイルの内容を１バイトだけ直接各命令。 | 
+| OPE_RESB  | RESBは「reserve byte」の略で、指定したバイト数だけ`0x00`で埋める| 
 | NO_PARAM  | 					| 
 | OPE_M     | 					| 
 | OPE_MR    | 					| 
