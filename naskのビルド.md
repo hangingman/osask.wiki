@@ -2,6 +2,7 @@
 
 * [GO/nask](http://oswiki.osask.jp/?GO%2Fnask)
 * [NASK環境からの解脱](http://seesaawiki.jp/w/yamaneko1144/d/1.NASK%B4%C4%B6%AD%A4%AB%A4%E9%A4%CE%B2%F2%C3%A6)
+* [OS自作入門１日目の２](http://d.hatena.ne.jp/progkenji/20081227/1230365300)
 
 以下が`helloos.nas`の簡単なアセンブラのオペコードしか使っていないバージョン
 * `DB`, `RESB`しか使用していない
