@@ -1,7 +1,7 @@
 ### 概要
 
 現在`nask`のコピー版ツールを開発中
-[Hiroyuki-Nagata/opennask](https://github.com/Hiroyuki-Nagata/opennask)
+[HariboteLikeHobbyOS/opennask](https://github.com/HariboteLikeHobbyOS/opennask)
   
 * OS自作入門メモ  
 [https://www.buildos.esy.es/](https://www.buildos.esy.es/)
